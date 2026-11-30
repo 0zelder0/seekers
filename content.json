@@ -16,5 +16,10 @@
       "until": "2027-01-15"
     }
   ],
-  "gallery": []
+  "gallery": [
+    {
+      "src": "uploads/gallery-1796050846964-1.jpg",
+      "caption": "Entrance of Coaching"
+    }
+  ]
 }
