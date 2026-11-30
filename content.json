@@ -1,5 +1,7 @@
 {
-  "text": {},
+  "text": {
+    "fees.1": "Prices of individual and collective Subjects"
+  },
   "images": {},
   "fees": {
     "admission": 5000,
@@ -8,6 +10,11 @@
   "contact": {
     "wa": ""
   },
-  "announcements": [],
+  "announcements": [
+    {
+      "text": "we are starting our academy from 15th December.",
+      "until": "2027-01-15"
+    }
+  ],
   "gallery": []
 }
